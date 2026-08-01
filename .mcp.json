@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "obriym-crm": {
+      "type": "http",
+      "url": "https://obriym-crm.com/api/mcp"
+    }
+  }
+}
