@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Added the plugin icon (`assets/icon.svg`) and declared it as `icon` in `plugin.json`.
+- Declared the Obriym CRM Privacy Policy as `privacyPolicyUrl` in `plugin.json`.
+
 ## 1.0.0
 
 - Initial public Claude Code plugin configuration.

@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "obriym-crm",
   "displayName": "Obriym CRM",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect Claude Code to Obriym CRM to search and operate permitted CRM workspace records through the secure remote MCP server.",
   "author": {
     "name": "Obriym CRM",
@@ -10,6 +10,8 @@
     "url": "https://obriym-crm.com"
   },
   "homepage": "https://obriym-crm.com/en/integrations/mcp",
+  "icon": "assets/icon.svg",
+  "privacyPolicyUrl": "https://obriym-crm.com/en/privacy",
   "repository": "https://github.com/SerhiiOberemchuk/obriym-crm-claude-plugin",
   "license": "MIT",
   "keywords": [

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img">
+  <title>Obriym CRM</title>
+  <!--
+    Plugin-directory icon. Same tile as obriym-crm public/brand/mark.svg (the
+    mark on its own dark ground, for listings whose background is not ours):
+    the two open "horizon" arcs, scaled 120 -> 512 with the scale baked into the
+    coordinates. Full-bleed, not rounded, so the ground is solid to every edge.
+
+    Stroke is the brand's compact weight (13 at 120px) rather than the default
+    9.5, because the directory also shows this at 32px, where the default thins
+    out. Fixed colours: the dark tile keeps the mark readable on light and dark
+    themes alike.
+  -->
+  <rect width="512" height="512" fill="#181713"/>
+  <path d="M112.717 278.707 A145.067 145.067 0 0 0 400.521 243.371" fill="none" stroke="#f4eee7" stroke-width="55.467"/>
+  <path d="M132.147 255.949 A145.067 145.067 0 0 1 418.509 220.787" fill="none" stroke="#f08a3d" stroke-width="55.467"/>
+</svg>
